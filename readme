@@ -1,0 +1,93 @@
+## Snake Water Gun Game: Terminal and GUI Versions
+
+    This project contains two C-language implementations of the classic "Snake-Water-Gun" game. It includes a simple text-based version that runs in the terminal and a more interactive Graphical User Interface (GUI) version built with the SDL2 library.
+
+    In both versions, the player chooses one of the three options to compete against a random choice made by the computer.
+
+
+
+## Game Rules:
+
+    -> Snake drinks Water (Snake wins)
+    -> Gun shoots Snake (Gun wins)
+    -> Water rusts Gun (Water wins)
+
+
+
+## Prerequisites:
+
+    To compile and run both parts of this project, you will need:
+        -> A C compiler, such as GCC (MinGW-w64 on Windows).
+        -> The SDL2 development library installed and configured (for the GUI version only).
+
+
+
+## Part 1: Terminal (CLI) Version
+
+    This is a lightweight, text-only implementation of the game that runs in any standard command-line terminal.
+
+
+
+## Features:
+
+    -> Command-line Interaction: Play the game using simple text input and output.
+    -> Input Validation: The program checks if the input is a valid number and rejects any alphabeti or special characters, out of range numbers like(user_input<0 || user_input>2).
+    -> Random Opponent: The computer's choice is selected randomly for each game.
+    -> Clear Results: The choices of both the player and the computer are printed, followed by the outcome of the game.
+
+
+## How to Play:
+
+    1. Compile and run the program from your terminal.
+    2. When prompted with "Give your number:", enter one of the following and press Enter:
+        -> 0 for Snake
+        -> 1 for Gun
+        -> 2 for Water
+    3. The terminal will display your choice, the computer's choice, and the result.
+
+
+
+## Compilation:
+
+    Save the terminal code as terminal_game.c. Compile it using the following command:
+        -> gcc terminal_game.c -o terminal_game.exe
+
+
+
+## Part 2: Graphical (GUI) Version with SDL2
+
+    This is a more polished, user-friendly, and visual implementation using the SDL2 library to create a game window.
+
+
+
+## Features:
+
+    1. Graphical Window: A dedicated window displays the game elements.
+    2. Mouse Input: The player makes their choice by clicking on graphical buttons.
+    3. Visual Feedback: Choices are represented by colored squares (Green for Snake, Blue for Water, Red for Gun).
+    4. Prominent Highlighting: Thick white and yellow borders clearly indicate the player's and the computer's selections.
+    5. Game State Management: The game pauses to display the result of a round and resets upon the next click.
+    6. Dynamic Window Title: The result of each round is conveniently displayed in the window's title bar.
+
+
+
+## How to Play:
+
+    1. Run the application. You will see two rows of three colored squares.
+    2. The top row represents your choices. Use your mouse to click on one of the squares.
+    3. A thick white border will appear around your choice, and a thick yellow border will highlight the computer's random choice in the bottom row.
+    4. The result ("You Won!!!", "Computer Won!!!", or "Draw!") will be displayed in the window's title bar.
+    5. Click again on any of the top squares to start a new round.
+
+
+
+## Dependencies:
+
+    This version requires the SDL2 library.
+
+
+
+## Compilation & Running:
+
+    Save the GUI code as gui_game.c. To compile, you must link against the SDL2 libraries. For a MinGW-w64 environment on Windows, use this command:
+        -> gcc gui_game.c -o gui_game.exe -lmingw32 -lSDL2main -lSDL2 -mwindows
